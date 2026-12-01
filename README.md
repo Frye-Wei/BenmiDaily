@@ -18,9 +18,9 @@
 
 ## 界面预览
 
-![QQ_2026-12-01_14-38-14.png](C:\Users\10767\Downloads\QQ_2026-12-01_14-38-14.png)
+![界面预览 1](resources/screenshots/screenshot-1.png)
 
-![QQ_2026-12-01_14-39-40.png](C:\Users\10767\Downloads\QQ_2026-12-01_14-39-40.png)
+![界面预览 2](resources/screenshots/screenshot-2.png)
 
 ## 环境要求
 
