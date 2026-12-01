@@ -1,0 +1,7 @@
+# 统一换行符为 LF，避免跨平台 / 打包时 CRLF/LF 混用问题
+* text=auto eol=lf
+
+# 图标等二进制不参与文本行尾转换
+*.png binary
+*.ico binary
+*.exe binary

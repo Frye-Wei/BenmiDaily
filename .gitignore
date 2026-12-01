@@ -1,0 +1,27 @@
+# ---- 用户数据（不要入库：包含个人日志与单实例锁）----
+data/
+
+# ---- Neutralino 运行时生成 ----
+neutralinojs.log
+.tmp/
+window_state.config.json
+
+# ---- IDE / 工具缓存 ----
+.screenshots/
+.trae-html-share-packages/
+.idea/
+.vscode/
+*.suo
+
+# ---- 构建产物（通过 GitHub Releases 分发，不入库）----
+dist/
+bin/
+
+# ---- 本地开发用预编译运行时 ----
+# Neutralinojs 官方二进制，可从发行版或 neu update 重新获取，无需入库
+BenmiDaily.exe
+
+# ---- 操作系统 ----
+Thumbs.db
+Desktop.ini
+.DS_Store
